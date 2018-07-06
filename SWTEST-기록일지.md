@@ -1,1 +1,2 @@
-Welcome to the SWTEST wiki!
+### 7/6 
+* 1926. 간단한 369게임 (SW Expert)
