@@ -6,3 +6,7 @@
 
 * Stack
 * Queue
+* SW Expert) 2071. 평균값 구하기 D1
+* SW Expert) 2068. 최대수 구하기 D1
+* SW Expert) 2063. 중간값 찾기 D1
+
