@@ -20,6 +20,8 @@
 * SW Expert) 2025. N줄덧셈 D1
 * SW Expert) 1938. 아주 간단한 계산기 D1
 * SW Expert) 1933. 간단한 N 의 약수 D1
+* SW Expert) 2007. 패턴 마디의 길이 D2
+* SW Expert) 2005. 파스칼의 삼각형 D2
 
 
 
