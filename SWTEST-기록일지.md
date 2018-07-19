@@ -15,5 +15,11 @@
 * SW Expert) 2050. 알파벳을 숫자로 변환 D1
 * SW Expert) 2046. 스탬프 찍기 D1
 * SW Expert) 2043. 서랍의 비밀번호 D1
+* SW Expert) 2029. 몫과 나머지 출력하기 D1
+* SW Expert) 2027. 대각선 출력하기 D1
+* SW Expert) 2025. N줄덧셈 D1
+* SW Expert) 1938. 아주 간단한 계산기 D1
+* SW Expert) 1933. 간단한 N 의 약수 D1
+
 
 
