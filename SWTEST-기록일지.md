@@ -24,4 +24,10 @@
 * SW Expert) 2005. 파스칼의 삼각형 D2
 * SW Expert) 2001. 파리 퇴치 D2
 
+### 7/21
+* SW Expert) 1989. 초심자의 회문 검사 D2
+* SW Expert) 1986. 지그재그 숫자 D2
+* SW Expert) 1984. 중간 평균값 구하기 D2
+* SW Expert) 1983. 조교의 성적 매기기 D2
+* SW Expert) 1979. 어디에 단어가 들어갈 수 있을까 D2
 
