@@ -30,4 +30,8 @@
 * SW Expert) 1984. 중간 평균값 구하기 D2
 * SW Expert) 1983. 조교의 성적 매기기 D2
 * SW Expert) 1979. 어디에 단어가 들어갈 수 있을까 D2
-
+* SW Expert) 1976. 시각 덧셈 D2
+* SW Expert) 1974. 스도쿠 검증 D2
+* SW Expert) 1970. 쉬운 거스름돈 D2
+* SW Expert) 1961. 숫자 배열 회전 D2
+* SW Expert) 1959. 두 개의 숫자열 D2
