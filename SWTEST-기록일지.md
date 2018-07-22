@@ -35,3 +35,10 @@
 * SW Expert) 1970. 쉬운 거스름돈 D2
 * SW Expert) 1961. 숫자 배열 회전 D2
 * SW Expert) 1959. 두 개의 숫자열 D2
+
+### 7/22
+* SW Expert) 1954. 달팽이 숫자 D2 1시간
+* SW Expert) 1948. 날짜 계산기 D2
+* SW Expert) 1945. 간단한 소인수분해 D2
+* SW Expert) 1946. 간단한 압축 풀기 D2
+* SW Expert) 1940. 가랏! RC카! D2
