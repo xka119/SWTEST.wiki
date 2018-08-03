@@ -74,3 +74,5 @@
 * SW Expert) 3499. 3376. 파도반 수열 D3
 * SW Expert) 3499. 3408. 세가지 합 구하기 D3
 * SW Expert) 3499. 3975. 승률 비교하기 D3
+* SW Expert) 3750. Digit sum D3
+* SW Expert) 3142. 영준이와 신비한 뿔의 숲 D3
