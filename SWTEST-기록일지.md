@@ -61,3 +61,9 @@
 * SW Expert) 4299. 태혁이의 사랑은 타이밍 D3
 * SW Expert) 4371. 항구에 들어오는 배 D3
 * SW Expert) 4522. 세상의 모든 팰린드롬 D3
+
+### 7/28
+* SW Expert) 3431. 준환이의 운동관리 D3
+* SW Expert) 3456. 직사각형 길이 찾기 D3
+* SW Expert) 3314. 보충학습과 평균 D3
+* SW Expert) 3499. 퍼펙트 셔플 D3
