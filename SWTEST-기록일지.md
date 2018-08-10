@@ -76,3 +76,7 @@
 * SW Expert) 3499. 3975. 승률 비교하기 D3
 * SW Expert) 3750. Digit sum D3
 * SW Expert) 3142. 영준이와 신비한 뿔의 숲 D3
+
+### 8/10
+* SW Expert) 5162. 두가지 빵의 딜레마 D3
+* SW Expert) 1234. [S/W 문제해결 기본] 10일차 - 비밀번호 D3
