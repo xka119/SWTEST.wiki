@@ -85,3 +85,9 @@
 * SW Expert) 5215. 햄버거 다이어트 D3
 * SW Expert) 3131. 100만 이하의 모든 소수 D3
 * SW Expert) 1213. [S/W 문제해결 기본] 3일차 - String D3
+
+### 9/10
+* BackJoon) 1157. 단어공부
+
+### 9/14
+* BackJoon) 
