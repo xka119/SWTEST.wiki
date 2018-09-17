@@ -90,4 +90,5 @@
 * BackJoon) 1157. 단어공부
 
 ### 9/14
-* BackJoon) 
+* BackJoon) 5622. 다이얼
+* BackJoon) 10828. 스택
