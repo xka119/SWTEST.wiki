@@ -109,3 +109,7 @@
 * BackJoon) 1764. 듣보잡
 * BackJoon) 5032. 탄산 음료
 * SW Expert) 5356. 의석이의 세로로 말해요 D3
+* SW Expert) 3347. 올림픽 종목 투표 D4
+* SW Expert) 4261. 빠른 휴대전화 키패드 D4
+* SW Expert) 4050. 재관이의 대량 할인 D4
+* SW Expert) 3143. 가장 빠른 문자열 타이핑 D4
