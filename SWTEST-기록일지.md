@@ -102,3 +102,10 @@
 * BackJoon) 1748. 수 이어 쓰기 1
 * BackJoon) 2804. 크로스워드 만들기
 * BackJoon) 2798. 블랙잭
+
+### 10/2
+* BackJoon) 1012. 유기농 배추
+* BackJoon) 2178. 미로 탐색
+* BackJoon) 1764. 듣보잡
+* BackJoon) 5032. 탄산 음료
+* SW Expert) 5356. 의석이의 세로로 말해요 D3
