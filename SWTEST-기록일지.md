@@ -131,4 +131,12 @@
 * SW Expert ) 1234. [S/W 문제해결 기본] 10일차 - 비밀번호 D3
 * SW Expert ) 1221. [S/W 문제해결 기본] 5일차 - GNS D3
 * SW Expert ) 1222. [S/W 문제해결 기본] 6일차 - 계산기1 D4
+* SW Expert ) 5658. [모의 SW 역량테스트] 보물상자 비밀번호
+* BackJoon) 6603. 로또
+* BackJoon) 1182. 부분집합의 합
+
+### 10/9
+* BackJoon) 2583. 영역구하기
+* BackJoon) 7576. 토마토 
+* BackJoon) 14502. 연구소
 
