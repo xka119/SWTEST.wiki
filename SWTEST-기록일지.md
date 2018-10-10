@@ -142,3 +142,10 @@
 * BackJoon) 15873. 공백 없는 A+B
 * BackJoon) 15552. 빠른 A+B
 
+### 10/10
+* BackJoon) 1051. 숫자 정사각형
+* BackJoon) 1094. 막대기
+* BackJoon) 11724. 연결 요소의 개수
+* BackJoon) 2468. 안전 영역
+* BackJoon) 15988. 1, 2, 3 더하기 3
+
